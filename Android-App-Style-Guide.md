@@ -14,7 +14,7 @@
 
 * Menu icon: 36 x 36
 * Search icon: 29 x 29
-* Event hero: 320 x 170 (has a drop shadow of 1px #C6C6C9)
+* Event hero: 300 x 170 (has a drop shadow of 1px #C6C6C9)
 
 ### Fonts
 
@@ -30,6 +30,9 @@ H3
 * font: normal 12px Roboto;
 * color: #fff;
 
-### Colors
+### Color Bars
 
-Gray Nav Background: #EBEBEB
+Gray Nav Background: 
+* width: 100%
+* height: 48px
+* color: #EBEBEB 
