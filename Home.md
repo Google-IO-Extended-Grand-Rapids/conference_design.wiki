@@ -1,6 +1,3 @@
-
-# Home
-
 ![Home](https://github.com/Google-IO-Extended-Grand-Rapids/conference_design/blob/master/androidapp/styleguide/home.png)
 
 ### Images
