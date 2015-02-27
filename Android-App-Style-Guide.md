@@ -12,9 +12,9 @@
 
 ### Images
 
-Menu icon: 36 x 36
-Search icon: 29 x 29
-Event hero: 320 x 170 (has a drop shadow of 1px #C6C6C9)
+* Menu icon: 36 x 36
+* Search icon: 29 x 29
+* Event hero: 320 x 170 (has a drop shadow of 1px #C6C6C9)
 
 ### Fonts
 
